@@ -37,23 +37,11 @@
 
 ---
 
-## 📊 Stats
 
-<div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Aba14COL&show_icons=true&theme=radical&hide_border=true&count_private=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aba14COL&layout=compact&theme=radical&hide_border=true"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aba14COL&theme=radical&hide_border=true"/>
-</div>
-
----
 
 <div align="center">
 
 > *"Actitud positiva, trabajo en equipo, soy amable y proactivo :)"*
 
-![Profile Views](https://komarev.com/ghpvc/?username=Aba14COL&color=F75C7E&style=flat-square&label=visitas)
 
 </div>
